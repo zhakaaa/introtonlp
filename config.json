@@ -1,0 +1,53 @@
+{
+  "seed": 42,
+  "data": {
+    "source": "IMDB Large Movie Review Dataset v1.0 (Maas et al., 2011), via the Hugging Face mirror stanfordnlp/imdb",
+    "val_fraction": 0.1,
+    "near_duplicate_jaccard": 0.8
+  },
+  "vectorizer": {
+    "ngram_max": 2,
+    "min_df": 3,
+    "max_features": 50000,
+    "sublinear_tf": true,
+    "use_negation": true,
+    "use_stopwords": true,
+    "use_stemming": true
+  },
+  "naive_bayes": {
+    "alpha": 1.0
+  },
+  "logistic_regression": {
+    "optimizer": "mini-batch SGD",
+    "loss": "binary cross-entropy + L2",
+    "batch_size": 64,
+    "max_epochs": 20,
+    "lr_schedule": "inverse time decay: lr_t = lr / (1 + lr_decay * epoch)",
+    "lr_decay": 0.1,
+    "bias_lr_scale": 0.01,
+    "early_stopping_patience": 3,
+    "checkpoint_rule": "lowest validation loss",
+    "grid": {
+      "lr": [
+        8.0,
+        32.0,
+        64.0,
+        128.0
+      ],
+      "l2": [
+        0.0,
+        1e-06,
+        1e-05
+      ]
+    },
+    "seeds_for_variability": [
+      1,
+      2,
+      3
+    ]
+  },
+  "evaluation": {
+    "threshold": 0.5,
+    "bootstrap_resamples": 1000
+  }
+}

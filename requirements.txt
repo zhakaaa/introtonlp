@@ -1,0 +1,11 @@
+# No third-party packages are required.
+# Everything (tokenizer, Porter stemmer, TF-IDF, Naive Bayes, logistic regression,
+# SGD training loop, metrics, SVG plots, GUI) uses only the Python standard library.
+#
+# Tested with: Python 3.15.2 (macOS 26, Apple M5). Minimum: Python 3.10.
+# Standard-library modules used: json, math, random, re, collections, functools,
+# statistics, zlib, urllib, subprocess, concurrent.futures, tracemalloc, time,
+# platform, html, tkinter (GUI demo only).
+#
+# Data download uses the system `curl` as a fallback when Python has no SSL root
+# certificates (python.org macOS builds before running "Install Certificates.command").
