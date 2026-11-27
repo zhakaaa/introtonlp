@@ -1,0 +1,23 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 282' width='640' height='282' font-family='-apple-system, Helvetica, Arial, sans-serif'>
+<rect width='640' height='282' fill='#fcfcfb'/>
+<text x='20' y='28' font-size='15' font-weight='600' fill='#0b0b0b'>Reviews per split and class</text>
+<text x='142' y='65.0' font-size='12' text-anchor='end' fill='#0b0b0b'>train · negative</text>
+<rect x='150' y='48' width='378.6' height='26' rx='4' fill='#2a78d6'><title>train · negative: 11189</title></rect>
+<text x='534.6' y='65.0' font-size='12' fill='#52514e'>11,189</text>
+<text x='142' y='99.0' font-size='12' text-anchor='end' fill='#0b0b0b'>train · positive</text>
+<rect x='150' y='82' width='379.8' height='26' rx='4' fill='#2a78d6'><title>train · positive: 11223</title></rect>
+<text x='535.8' y='99.0' font-size='12' fill='#52514e'>11,223</text>
+<text x='142' y='133.0' font-size='12' text-anchor='end' fill='#0b0b0b'>val · negative</text>
+<rect x='150' y='116' width='42.1' height='26' rx='4' fill='#2a78d6'><title>val · negative: 1243</title></rect>
+<text x='198.1' y='133.0' font-size='12' fill='#52514e'>1,243</text>
+<text x='142' y='167.0' font-size='12' text-anchor='end' fill='#0b0b0b'>val · positive</text>
+<rect x='150' y='150' width='42.2' height='26' rx='4' fill='#2a78d6'><title>val · positive: 1247</title></rect>
+<text x='198.2' y='167.0' font-size='12' fill='#52514e'>1,247</text>
+<text x='142' y='201.0' font-size='12' text-anchor='end' fill='#0b0b0b'>test · negative</text>
+<rect x='150' y='184' width='415.0' height='26' rx='4' fill='#2a78d6'><title>test · negative: 12264</title></rect>
+<text x='571.0' y='201.0' font-size='12' fill='#52514e'>12,264</text>
+<text x='142' y='235.0' font-size='12' text-anchor='end' fill='#0b0b0b'>test · positive</text>
+<rect x='150' y='218' width='420.0' height='26' rx='4' fill='#2a78d6'><title>test · positive: 12412</title></rect>
+<text x='576.0' y='235.0' font-size='12' fill='#52514e'>12,412</text>
+<text x='360.0' y='274' font-size='12' text-anchor='middle' fill='#52514e'>number of reviews</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 350' width='640' height='350' font-family='-apple-system, Helvetica, Arial, sans-serif'>
+<rect width='640' height='350' fill='#fcfcfb'/>
+<text x='20' y='28' font-size='15' font-weight='600' fill='#0b0b0b'>Review length (words), training split</text>
+<text x='142' y='65.0' font-size='12' text-anchor='end' fill='#0b0b0b'>0-99</text>
+<rect x='150' y='48' width='100.8' height='26' rx='4' fill='#2a78d6'><title>0-99: 2424</title></rect>
+<text x='256.8' y='65.0' font-size='12' fill='#52514e'>2,424</text>
+<text x='142' y='99.0' font-size='12' text-anchor='end' fill='#0b0b0b'>100-199</text>
+<rect x='150' y='82' width='420.0' height='26' rx='4' fill='#2a78d6'><title>100-199: 10098</title></rect>
+<text x='576.0' y='99.0' font-size='12' fill='#52514e'>10,098</text>
+<text x='142' y='133.0' font-size='12' text-anchor='end' fill='#0b0b0b'>200-299</text>
+<rect x='150' y='116' width='181.6' height='26' rx='4' fill='#2a78d6'><title>200-299: 4367</title></rect>
+<text x='337.6' y='133.0' font-size='12' fill='#52514e'>4,367</text>
+<text x='142' y='167.0' font-size='12' text-anchor='end' fill='#0b0b0b'>300-399</text>
+<rect x='150' y='150' width='93.2' height='26' rx='4' fill='#2a78d6'><title>300-399: 2241</title></rect>
+<text x='249.2' y='167.0' font-size='12' fill='#52514e'>2,241</text>
+<text x='142' y='201.0' font-size='12' text-anchor='end' fill='#0b0b0b'>400-599</text>
+<rect x='150' y='184' width='85.1' height='26' rx='4' fill='#2a78d6'><title>400-599: 2047</title></rect>
+<text x='241.1' y='201.0' font-size='12' fill='#52514e'>2,047</text>
+<text x='142' y='235.0' font-size='12' text-anchor='end' fill='#0b0b0b'>600-799</text>
+<rect x='150' y='218' width='31.2' height='26' rx='4' fill='#2a78d6'><title>600-799: 750</title></rect>
+<text x='187.2' y='235.0' font-size='12' fill='#52514e'>750</text>
+<text x='142' y='269.0' font-size='12' text-anchor='end' fill='#0b0b0b'>800-1199</text>
+<rect x='150' y='252' width='19.5' height='26' rx='4' fill='#2a78d6'><title>800-1199: 468</title></rect>
+<text x='175.5' y='269.0' font-size='12' fill='#52514e'>468</text>
+<text x='142' y='303.0' font-size='12' text-anchor='end' fill='#0b0b0b'>1200+</text>
+<rect x='150' y='286' width='2.0' height='26' rx='4' fill='#2a78d6'><title>1200+: 17</title></rect>
+<text x='158.0' y='303.0' font-size='12' fill='#52514e'>17</text>
+<text x='360.0' y='342' font-size='12' text-anchor='middle' fill='#52514e'>number of training reviews</text>
+</svg>

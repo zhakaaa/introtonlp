@@ -1,0 +1,82 @@
+{
+  "source": "IMDB Large Movie Review Dataset v1.0 (Maas et al., 2011), via the Hugging Face mirror stanfordnlp/imdb",
+  "official": {
+    "train": {
+      "n": 25000,
+      "positive": 12500,
+      "negative": 12500,
+      "positive_share": 0.5,
+      "words_mean": 242.3,
+      "words_median": 181.0,
+      "words_min": 10,
+      "words_max": 2525,
+      "words_p95": 622,
+      "empty_texts": 0
+    },
+    "test": {
+      "n": 25000,
+      "positive": 12500,
+      "negative": 12500,
+      "positive_share": 0.5,
+      "words_mean": 236.9,
+      "words_median": 178.0,
+      "words_min": 6,
+      "words_max": 2389,
+      "words_p95": 605,
+      "empty_texts": 0
+    }
+  },
+  "removed": {
+    "exact_duplicates_within_official_train": 98,
+    "exact_duplicates_within_official_test": 201,
+    "exact_duplicates_across_splits": {
+      "val_vs_train": 0,
+      "test_vs_train_val": 123
+    },
+    "near_duplicates_across_splits": {
+      "val_vs_train": 0,
+      "test_vs_train_val": 0
+    },
+    "near_duplicate_examples": []
+  },
+  "splits": {
+    "train": {
+      "n": 22412,
+      "positive": 11223,
+      "negative": 11189,
+      "positive_share": 0.5008,
+      "words_mean": 243.1,
+      "words_median": 181.0,
+      "words_min": 10,
+      "words_max": 2525,
+      "words_p95": 621,
+      "empty_texts": 0
+    },
+    "val": {
+      "n": 2490,
+      "positive": 1247,
+      "negative": 1243,
+      "positive_share": 0.5008,
+      "words_mean": 238.1,
+      "words_median": 174.0,
+      "words_min": 24,
+      "words_max": 1666,
+      "words_p95": 642,
+      "empty_texts": 0
+    },
+    "test": {
+      "n": 24676,
+      "positive": 12412,
+      "negative": 12264,
+      "positive_share": 0.503,
+      "words_mean": 237.0,
+      "words_median": 179.0,
+      "words_min": 6,
+      "words_max": 2389,
+      "words_p95": 605,
+      "empty_texts": 0
+    }
+  },
+  "split_rule": "val = stratified 10% of the de-duplicated official train split (seed 42); test = official test split minus duplicates of train/val",
+  "prepare_seconds": 594.4
+}
