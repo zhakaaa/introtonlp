@@ -1,0 +1,42 @@
+[
+  {
+    "variant": "full pipeline (selected)",
+    "vocabulary": 50000,
+    "best_epoch": 2,
+    "val_loss": 0.2321,
+    "val_accuracy": 0.9084,
+    "val_macro_f1": 0.9084
+  },
+  {
+    "variant": "unigrams only (no bigrams)",
+    "vocabulary": 31182,
+    "best_epoch": 2,
+    "val_loss": 0.2568,
+    "val_accuracy": 0.8936,
+    "val_macro_f1": 0.8936
+  },
+  {
+    "variant": "no negation marking",
+    "vocabulary": 50000,
+    "best_epoch": 2,
+    "val_loss": 0.2359,
+    "val_accuracy": 0.9024,
+    "val_macro_f1": 0.9024
+  },
+  {
+    "variant": "no stemming",
+    "vocabulary": 50000,
+    "best_epoch": 3,
+    "val_loss": 0.2266,
+    "val_accuracy": 0.9084,
+    "val_macro_f1": 0.9084
+  },
+  {
+    "variant": "keep stop-words",
+    "vocabulary": 50000,
+    "best_epoch": 6,
+    "val_loss": 0.2195,
+    "val_accuracy": 0.9096,
+    "val_macro_f1": 0.9096
+  }
+]

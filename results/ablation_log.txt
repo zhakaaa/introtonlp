@@ -1,0 +1,35 @@
+  [full pipeline (selected)] epoch  1  lr=128.000  train_loss=0.1394  val_loss=0.2405  val_acc=0.9024
+  [full pipeline (selected)] epoch  2  lr=116.364  train_loss=0.0954  val_loss=0.2321  val_acc=0.9084
+  [full pipeline (selected)] epoch  3  lr=106.667  train_loss=0.0746  val_loss=0.2340  val_acc=0.9056
+  [full pipeline (selected)] epoch  4  lr=98.462  train_loss=0.0625  val_loss=0.2366  val_acc=0.9036
+  [full pipeline (selected)] epoch  5  lr=91.429  train_loss=0.0521  val_loss=0.2351  val_acc=0.9052
+{'variant': 'full pipeline (selected)', 'vocabulary': 50000, 'best_epoch': 2, 'val_loss': 0.2321, 'val_accuracy': 0.9084, 'val_macro_f1': 0.9084}
+  [unigrams only (no bigrams)] epoch  1  lr=128.000  train_loss=0.1594  val_loss=0.2597  val_acc=0.8904
+  [unigrams only (no bigrams)] epoch  2  lr=116.364  train_loss=0.1185  val_loss=0.2568  val_acc=0.8936
+  [unigrams only (no bigrams)] epoch  3  lr=106.667  train_loss=0.0960  val_loss=0.2617  val_acc=0.8892
+  [unigrams only (no bigrams)] epoch  4  lr=98.462  train_loss=0.0865  val_loss=0.2737  val_acc=0.8908
+  [unigrams only (no bigrams)] epoch  5  lr=91.429  train_loss=0.0726  val_loss=0.2717  val_acc=0.8884
+{'variant': 'unigrams only (no bigrams)', 'vocabulary': 31182, 'best_epoch': 2, 'val_loss': 0.2568, 'val_accuracy': 0.8936, 'val_macro_f1': 0.8936}
+  [no negation marking] epoch  1  lr=128.000  train_loss=0.1416  val_loss=0.2420  val_acc=0.8976
+  [no negation marking] epoch  2  lr=116.364  train_loss=0.0970  val_loss=0.2359  val_acc=0.9024
+  [no negation marking] epoch  3  lr=106.667  train_loss=0.0752  val_loss=0.2369  val_acc=0.9024
+  [no negation marking] epoch  4  lr=98.462  train_loss=0.0638  val_loss=0.2422  val_acc=0.9012
+  [no negation marking] epoch  5  lr=91.429  train_loss=0.0529  val_loss=0.2399  val_acc=0.9036
+{'variant': 'no negation marking', 'vocabulary': 50000, 'best_epoch': 2, 'val_loss': 0.2359, 'val_accuracy': 0.9024, 'val_macro_f1': 0.9024}
+  [no stemming] epoch  1  lr=128.000  train_loss=0.1385  val_loss=0.2368  val_acc=0.9060
+  [no stemming] epoch  2  lr=116.364  train_loss=0.0938  val_loss=0.2267  val_acc=0.9129
+  [no stemming] epoch  3  lr=106.667  train_loss=0.0728  val_loss=0.2266  val_acc=0.9084
+  [no stemming] epoch  4  lr=98.462  train_loss=0.0613  val_loss=0.2288  val_acc=0.9076
+  [no stemming] epoch  5  lr=91.429  train_loss=0.0509  val_loss=0.2275  val_acc=0.9084
+  [no stemming] epoch  6  lr=85.333  train_loss=0.0450  val_loss=0.2283  val_acc=0.9076
+{'variant': 'no stemming', 'vocabulary': 50000, 'best_epoch': 3, 'val_loss': 0.2266, 'val_accuracy': 0.9084, 'val_macro_f1': 0.9084}
+  [keep stop-words] epoch  1  lr=128.000  train_loss=0.1395  val_loss=0.2314  val_acc=0.9108
+  [keep stop-words] epoch  2  lr=116.364  train_loss=0.0949  val_loss=0.2208  val_acc=0.9108
+  [keep stop-words] epoch  3  lr=106.667  train_loss=0.0740  val_loss=0.2203  val_acc=0.9088
+  [keep stop-words] epoch  4  lr=98.462  train_loss=0.0632  val_loss=0.2239  val_acc=0.9080
+  [keep stop-words] epoch  5  lr=91.429  train_loss=0.0516  val_loss=0.2196  val_acc=0.9120
+  [keep stop-words] epoch  6  lr=85.333  train_loss=0.0456  val_loss=0.2195  val_acc=0.9096
+  [keep stop-words] epoch  7  lr=80.000  train_loss=0.0414  val_loss=0.2209  val_acc=0.9096
+  [keep stop-words] epoch  8  lr=75.294  train_loss=0.0378  val_loss=0.2219  val_acc=0.9096
+  [keep stop-words] epoch  9  lr=71.111  train_loss=0.0348  val_loss=0.2227  val_acc=0.9100
+{'variant': 'keep stop-words', 'vocabulary': 50000, 'best_epoch': 6, 'val_loss': 0.2195, 'val_accuracy': 0.9096, 'val_macro_f1': 0.9096}
