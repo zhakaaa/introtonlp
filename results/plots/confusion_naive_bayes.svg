@@ -1,0 +1,22 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 380' width='420' height='380' font-family='-apple-system, Helvetica, Arial, sans-serif'>
+<rect width='420' height='380' fill='#fcfcfb'/>
+<text x='20' y='28' font-size='15' font-weight='600' fill='#0b0b0b'>Confusion matrix - Naive Bayes (test)</text>
+<text x='250' y='48' font-size='12' text-anchor='middle' fill='#52514e'>Predicted</text>
+<text transform='translate(28 190) rotate(-90)' font-size='12' text-anchor='middle' fill='#52514e'>True</text>
+<text x='190.0' y='64' font-size='12' text-anchor='middle' fill='#0b0b0b'>negative</text>
+<text x='122' y='134.0' font-size='12' text-anchor='end' fill='#0b0b0b'>negative</text>
+<text x='310.0' y='64' font-size='12' text-anchor='middle' fill='#0b0b0b'>positive</text>
+<text x='122' y='254.0' font-size='12' text-anchor='end' fill='#0b0b0b'>positive</text>
+<rect x='131' y='71' width='118' height='118' rx='4' fill='#2a78d6' fill-opacity='1.00'><title>true negative, predicted negative: 10852</title></rect>
+<text x='190.0' y='130.0' font-size='20' font-weight='600' text-anchor='middle' fill='#ffffff'>10852</text>
+<text x='190.0' y='150.0' font-size='11' text-anchor='middle' fill='#ffffff'>44.0%</text>
+<rect x='251' y='71' width='118' height='118' rx='4' fill='#2a78d6' fill-opacity='0.23'><title>true negative, predicted positive: 1412</title></rect>
+<text x='310.0' y='130.0' font-size='20' font-weight='600' text-anchor='middle' fill='#0b0b0b'>1412</text>
+<text x='310.0' y='150.0' font-size='11' text-anchor='middle' fill='#0b0b0b'>5.7%</text>
+<rect x='131' y='191' width='118' height='118' rx='4' fill='#2a78d6' fill-opacity='0.28'><title>true positive, predicted negative: 2033</title></rect>
+<text x='190.0' y='250.0' font-size='20' font-weight='600' text-anchor='middle' fill='#0b0b0b'>2033</text>
+<text x='190.0' y='270.0' font-size='11' text-anchor='middle' fill='#0b0b0b'>8.2%</text>
+<rect x='251' y='191' width='118' height='118' rx='4' fill='#2a78d6' fill-opacity='0.96'><title>true positive, predicted positive: 10379</title></rect>
+<text x='310.0' y='250.0' font-size='20' font-weight='600' text-anchor='middle' fill='#ffffff'>10379</text>
+<text x='310.0' y='270.0' font-size='11' text-anchor='middle' fill='#ffffff'>42.1%</text>
+</svg>

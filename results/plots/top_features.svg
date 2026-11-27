@@ -1,0 +1,53 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 622' width='640' height='622' font-family='-apple-system, Helvetica, Arial, sans-serif'>
+<rect width='640' height='622' fill='#fcfcfb'/>
+<text x='20' y='28' font-size='15' font-weight='600' fill='#0b0b0b'>Largest logistic-regression weights (|w|)</text>
+<text x='142' y='65.0' font-size='12' text-anchor='end' fill='#0b0b0b'>+ excel</text>
+<rect x='150' y='48' width='325.5' height='26' rx='4' fill='#2a78d6'><title>+ excel: 12.4</title></rect>
+<text x='481.5' y='65.0' font-size='12' fill='#52514e'>12.4</text>
+<text x='142' y='99.0' font-size='12' text-anchor='end' fill='#0b0b0b'>+ great</text>
+<rect x='150' y='82' width='314.7' height='26' rx='4' fill='#2a78d6'><title>+ great: 11.99</title></rect>
+<text x='470.7' y='99.0' font-size='12' fill='#52514e'>11.99</text>
+<text x='142' y='133.0' font-size='12' text-anchor='end' fill='#0b0b0b'>+ 7</text>
+<rect x='150' y='116' width='273.8' height='26' rx='4' fill='#2a78d6'><title>+ 7: 10.43</title></rect>
+<text x='429.8' y='133.0' font-size='12' fill='#52514e'>10.43</text>
+<text x='142' y='167.0' font-size='12' text-anchor='end' fill='#0b0b0b'>+ 7 10</text>
+<rect x='150' y='150' width='259.6' height='26' rx='4' fill='#2a78d6'><title>+ 7 10: 9.89</title></rect>
+<text x='415.6' y='167.0' font-size='12' fill='#52514e'>9.89</text>
+<text x='142' y='201.0' font-size='12' text-anchor='end' fill='#0b0b0b'>+ perfect</text>
+<rect x='150' y='184' width='243.1' height='26' rx='4' fill='#2a78d6'><title>+ perfect: 9.26</title></rect>
+<text x='399.1' y='201.0' font-size='12' fill='#52514e'>9.26</text>
+<text x='142' y='235.0' font-size='12' text-anchor='end' fill='#0b0b0b'>+ recommend</text>
+<rect x='150' y='218' width='237.0' height='26' rx='4' fill='#2a78d6'><title>+ recommend: 9.03</title></rect>
+<text x='393.0' y='235.0' font-size='12' fill='#52514e'>9.03</text>
+<text x='142' y='269.0' font-size='12' text-anchor='end' fill='#0b0b0b'>+ favorit</text>
+<rect x='150' y='252' width='233.1' height='26' rx='4' fill='#2a78d6'><title>+ favorit: 8.88</title></rect>
+<text x='389.1' y='269.0' font-size='12' fill='#52514e'>8.88</text>
+<text x='142' y='303.0' font-size='12' text-anchor='end' fill='#0b0b0b'>+ fun</text>
+<rect x='150' y='286' width='217.6' height='26' rx='4' fill='#2a78d6'><title>+ fun: 8.29</title></rect>
+<text x='373.6' y='303.0' font-size='12' fill='#52514e'>8.29</text>
+<text x='142' y='337.0' font-size='12' text-anchor='end' fill='#0b0b0b'>− worst</text>
+<rect x='150' y='320' width='420.0' height='26' rx='4' fill='#2a78d6'><title>− worst: 16</title></rect>
+<text x='576.0' y='337.0' font-size='12' fill='#52514e'>16</text>
+<text x='142' y='371.0' font-size='12' text-anchor='end' fill='#0b0b0b'>− bad</text>
+<rect x='150' y='354' width='357.5' height='26' rx='4' fill='#2a78d6'><title>− bad: 13.62</title></rect>
+<text x='513.5' y='371.0' font-size='12' fill='#52514e'>13.62</text>
+<text x='142' y='405.0' font-size='12' text-anchor='end' fill='#0b0b0b'>− disappoint</text>
+<rect x='150' y='388' width='351.2' height='26' rx='4' fill='#2a78d6'><title>− disappoint: 13.38</title></rect>
+<text x='507.2' y='405.0' font-size='12' fill='#52514e'>13.38</text>
+<text x='142' y='439.0' font-size='12' text-anchor='end' fill='#0b0b0b'>− bore</text>
+<rect x='150' y='422' width='348.9' height='26' rx='4' fill='#2a78d6'><title>− bore: 13.29</title></rect>
+<text x='504.9' y='439.0' font-size='12' fill='#52514e'>13.29</text>
+<text x='142' y='473.0' font-size='12' text-anchor='end' fill='#0b0b0b'>− wast</text>
+<rect x='150' y='456' width='304.0' height='26' rx='4' fill='#2a78d6'><title>− wast: 11.58</title></rect>
+<text x='460.0' y='473.0' font-size='12' fill='#52514e'>11.58</text>
+<text x='142' y='507.0' font-size='12' text-anchor='end' fill='#0b0b0b'>− aw</text>
+<rect x='150' y='490' width='274.8' height='26' rx='4' fill='#2a78d6'><title>− aw: 10.47</title></rect>
+<text x='430.8' y='507.0' font-size='12' fill='#52514e'>10.47</text>
+<text x='142' y='541.0' font-size='12' text-anchor='end' fill='#0b0b0b'>− 4 10</text>
+<rect x='150' y='524' width='263.0' height='26' rx='4' fill='#2a78d6'><title>− 4 10: 10.02</title></rect>
+<text x='419.0' y='541.0' font-size='12' fill='#52514e'>10.02</text>
+<text x='142' y='575.0' font-size='12' text-anchor='end' fill='#0b0b0b'>− poor</text>
+<rect x='150' y='558' width='241.2' height='26' rx='4' fill='#2a78d6'><title>− poor: 9.19</title></rect>
+<text x='397.2' y='575.0' font-size='12' fill='#52514e'>9.19</text>
+<text x='360.0' y='614' font-size='12' text-anchor='middle' fill='#52514e'>absolute weight</text>
+</svg>
