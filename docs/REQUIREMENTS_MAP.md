@@ -9,7 +9,7 @@ Status: ✅ done · ⚠️ partial (explained) · ⬜ team's own action / not do
 | Project report | ✅ | `REPORT.md` |
 | Technical documentation | ✅ | `docs/TECHNICAL.md`, `docs/DATASET_CARD.md` |
 | Accessible Git repository | ⚠️ | local git with stage-by-stage commits; pushing to GitHub/GitLab and sharing the link is the team's step |
-| Presentation slides | ⬜ | not made yet |
+| Presentation slides | ✅ | 15-slide deck with speaker notes: https://claude.ai/artifact/Un7Mb7SoKCg1evGmamoRWk (private until shared) |
 | Reproducible experiment results | ✅ | `config.json` (seeds), `prepare_data.py → train.py → evaluate.py`, `results/` |
 | Working demonstration | ✅ | `app.py` (GUI), `predict.py` (CLI) |
 
@@ -142,7 +142,7 @@ Status: ✅ done · ⚠️ partial (explained) · ⬜ team's own action / not do
 | C. Results, plots, metric outputs | ✅ | `results/` |
 | C. No private data, credentials or tokens | ✅ | `.gitignore` excludes data; no keys are used anywhere |
 | C. Share GitHub/GitLab link before defense | ⬜ | team's step |
-| D. Presentation slides | ⬜ | not made yet |
+| D. Presentation slides | ✅ | problem, dataset, preprocessing, representation, architecture, training config, learning curves, diagnosis, results + baseline, class-wise metrics, error analysis, ablation, demo, conclusion; speaker notes on every slide |
 
 ## §6 Individual knowledge assessment
 
