@@ -6,7 +6,7 @@
 * `[Slide N]` means "switch to slide N".
 * **⭐ KEY** marks something to say clearly and slowly. The grade depends on it, and the instructor listens for it.
 * **⚠️ Q** is a question the instructor is likely to ask right after this part, with a short answer.
-* The time budget follows the guidelines: 1 + 1.5 + 2 + 2 + 2 + 1.5 = 10 minutes, about 1,350 words of speech.
+* The time budget follows the guidelines: 1 + 1.5 + 2 + 2 + 2 + 1.5 = 10 minutes, about 1,450 words of speech. At a normal pace of ~145 words per minute that is 10 minutes, so rehearse with a timer.
 * Suggested split for a team of three: Speaker A does parts 1–2, Speaker B parts 3–4, Speaker C parts 5–6. Everyone still has to know the whole project, because questions are individual.
 
 ---
@@ -29,7 +29,7 @@ So, the task. It’s **⭐ KEY binary document-level sentiment classification.**
 * The **output** is a label, negative or positive, plus a probability between zero and one.
 * The **labels** come from the reviewer’s own star rating: four stars or less is negative, seven or more is positive. Neutral reviews aren’t in the dataset.
 
-Who would use this? Anyone who has to sort thousands of reviews or feedback messages by opinion, like a review site or a film distributor.
+It’s for anyone who has to sort thousands of reviews by opinion.
 
 And **⭐ KEY we fixed our success criteria before we looked at the test set:** macro-F1 of at least 0.88, and a statistically significant win over the Naive Bayes baseline. Spoiler: we hit both.
 
@@ -65,17 +65,15 @@ Now leakage, because that’s important. **⭐ KEY Four things keep test informa
 3. The vocabulary is built only on the training set.
 4. Our training script never even loads the test file.
 
-One honest caveat: train and validation can share movies, so validation is a bit optimistic. You’ll see that later.
-
 `[Slide 4]`
 
 Here’s how one review turns into features. Take “I didn’t like it. The acting was great!”
 
-1. **Cleaning** removes the HTML and lowercases the text.
-2. **Tokenizing** splits it into words and keeps “didn’t” as one token.
+1. We clean it and split it into words.
+2. “didn’t” stays one token.
 3. **⭐ KEY Negation marking:** every word after “not” or “n’t”, up to the next punctuation mark, gets a NOT_ prefix. So “like” becomes “NOT_like”, and the model learns it as a separate word with its own weight.
-4. **Stop-words:** we drop little words like “the” and “was”, but keep the negations.
-5. **Porter stemmer**, which we coded from the 1980 paper: “acting” becomes “act”.
+4. We drop stop-words like “the”, but keep the negations.
+5. The Porter stemmer turns “acting” into “act”.
 6. **Bigrams:** we add word pairs like “act great”.
 
 > **⚠️ Q:** *How did you prevent leakage?*
@@ -111,9 +109,7 @@ The model itself is **⭐ KEY logistic regression, which is basically one neuron
 
 The loss is **binary cross-entropy**, which punishes confident mistakes hard. There are **⭐ KEY 50,001 trainable parameters**, all trained from zero. No pretrained weights, nothing frozen.
 
-Why this model and not something simpler? Our baseline, Naive Bayes, assumes words are independent and just counts them per class. Logistic regression learns weights that directly separate the classes. It’s also convex, so training is stable, and it’s fully explainable. Why not a Transformer? It would be more accurate, but you can’t build one from scratch in plain Python and explain every line.
-
-We also have a **majority-class baseline**, which always predicts the most common label. That’s our floor.
+Why this model and not something simpler? Our baseline, Naive Bayes, assumes words are independent and just counts them per class. Logistic regression learns weights that directly separate the classes. It’s also convex, so training is stable, and it’s fully explainable. Our second baseline always predicts the most common label. That’s our floor.
 
 > **⚠️ Q:** *Which loss and optimizer, and why?*
 > Binary cross-entropy, because it’s the negative log-likelihood of a yes/no label and it’s convex here. Mini-batch SGD, because it’s simple and works on sparse data. The update is w ← w − lr · (p − y) · x.
@@ -133,7 +129,7 @@ The training setup:
 * Each run goes up to 20 epochs, with **early stopping**: if validation loss doesn’t improve for 3 epochs, we stop.
 * **⭐ KEY We keep the weights from the epoch with the lowest validation loss.** That’s our checkpoint rule, and it’s written in `config.json`.
 
-The winner was learning rate 128, no L2, epoch 2. Everything is logged in `experiments.jsonl`, and everything runs on a laptop CPU: under three seconds per epoch, and about nine minutes for all 15 runs.
+The winner was learning rate 128, no L2, epoch 2. Every run is logged, and it all runs on a laptop CPU in under three seconds per epoch.
 
 `[Slide 8]`
 
@@ -149,9 +145,9 @@ We also retrained with three other seeds. Test accuracy was 0.9006 plus or minus
 
 **⭐ KEY One thing that went wrong, and how we found it.**
 
-In our first grid search, the training loss jumped around: 0.33, then 0.78, then 0.32, then 0.86. We printed the parameters every epoch and saw the bias jumping between minus 3.7 and plus 4.4. On balanced data it should sit near zero.
+In our first grid search, the training loss jumped around: 0.33, then 0.78, then 0.32, then 0.86. We printed the parameters and saw the bias jumping between minus 3.7 and plus 4.4, when it should sit near zero.
 
-Here’s why. The bias always gets an input of 1, but each TF-IDF feature is about 0.09. So one shared learning rate was way too big for the bias. We gave the bias a step a hundred times smaller, and the curves became smooth. We kept the broken run in the repo as evidence.
+Here’s why. The bias always gets an input of 1, but each TF-IDF feature is about 0.09. So one shared learning rate was way too big for the bias. We gave the bias a step a hundred times smaller, and the curves became smooth.
 
 > **⚠️ Q:** *How do you spot over- and underfitting?*
 > Overfitting: training loss keeps falling while validation loss goes up. Underfitting: both are still high and still falling.
@@ -177,8 +173,6 @@ Is that difference real? Yes:
 * The 95 percent bootstrap confidence intervals don’t overlap.
 * **⭐ KEY McNemar’s test**, on the exact same reviews, gives a p-value around 10 to the minus 77. There are 1,824 reviews only our model gets right, against 858 only Naive Bayes gets right.
 
-The ROC curve also shows our model ranks reviews better at every threshold, not just at 0.5.
-
 `[Slide 11]`
 
 Per class:
@@ -192,14 +186,14 @@ Per class:
 * Macro-F1 would show it if we neglected one class.
 * ROC-AUC checks the scores at every threshold.
 
-And honestly, what they don’t tell us: whether the probabilities are calibrated, or how the model does on neutral reviews or other domains.
+What they don’t tell us: calibration, or how it does on neutral reviews.
 
 `[Slide 12]`
 
 Where does it fail?
 
-1. **Label noise.** Some “errors” are glowing reviews with a low star rating, so the label itself is wrong.
-2. **Sentiment shift.** “The first ten minutes were really boring… then I started liking it.” The model sees “boring” and votes negative, because it doesn’t read the order of the story.
+1. **Label noise.** Some “errors” are glowing reviews with a low star rating.
+2. **Sentiment shift.** “The first ten minutes were boring… then I liked it.” The model sees “boring” and votes negative.
 3. **Sarcasm.**
 4. **⭐ KEY The probability actually means something.** When the model is confident, it’s right 98 percent of the time. When it’s near 0.5, it’s basically a coin flip. So uncertain reviews could go to a human.
 
@@ -211,7 +205,7 @@ Last, an ablation on validation. We switched off one preprocessing step at a tim
 * Negation marking gives +0.6.
 * **⭐ KEY Stemming and stop-word removal didn’t help at all.**
 
-We didn’t change the model after that, because we’d already seen the test results, and re-tuning would break the rule of not tuning on test. That’s our first next step.
+We didn’t re-tune after that, because we’d already seen the test results.
 
 > **⚠️ Q:** *Precision vs recall vs F1? Macro vs micro vs weighted?*
 > Precision: of those we called positive, how many are positive. Recall: of all positives, how many we found. F1 is their harmonic mean. Macro averages the classes equally, weighted averages by class size, and micro equals accuracy here. All three are 0.8995 because the classes are balanced.
@@ -248,8 +242,8 @@ Prediction takes about a tenth of a millisecond.
 To wrap up:
 
 * **⭐ KEY A model written from scratch reaches 89.95 percent accuracy on the IMDB test set.** That’s significantly better than Naive Bayes, it runs on a CPU, and every prediction can be explained word by word.
-* **Limitations:** it doesn’t really understand word order beyond pairs of words, it can’t catch sarcasm, and it only knows IMDB-style English.
-* **Next steps:** drop the two preprocessing steps the ablation showed are useless, widen the learning-rate grid, and try a pretrained Transformer.
+* **Limitations:** no word order beyond word pairs, no sarcasm, IMDB-style English only.
+* **Next steps:** drop the two useless preprocessing steps and try a pretrained Transformer.
 
 All the code, configs, checkpoints and results are in the repository. Thanks for listening, we’re happy to take your questions.
 
