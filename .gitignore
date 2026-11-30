@@ -1,10 +1,7 @@
-# dataset (re-created by `python3 prepare_data.py`)
-data/raw/
-data/processed/
 # python
 __pycache__/
 *.pyc
 .venv/
+.DS_Store
 # course material (not ours to redistribute)
 NLP_Project_Pitching_and_Defense_Guidelines.pdf
-.DS_Store
