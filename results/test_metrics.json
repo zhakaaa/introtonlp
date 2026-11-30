@@ -195,10 +195,10 @@
     "accuracy_std": 0.0006190327571940185
   },
   "efficiency": {
-    "feature_extraction_seconds_test": 2.9,
+    "feature_extraction_seconds_test": 3.2,
     "logreg_scoring_seconds_test": 0.09,
-    "throughput_reviews_per_second": 8276,
-    "latency_ms_per_review_end_to_end": 0.105
+    "throughput_reviews_per_second": 7602,
+    "latency_ms_per_review_end_to_end": 0.117
   },
   "slices": {
     "short (<100 tokens)": {
